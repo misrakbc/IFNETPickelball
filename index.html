@@ -33,7 +33,8 @@
 
 <nav class="tabs">
   <button class="tab active" data-tab="checkin">Check-In</button>
-  <button class="tab" data-tab="all">All Attendees</button>
+  <button class="tab" data-tab="checked">Checked In</button>
+  <button class="tab" data-tab="all">All</button>
 </nav>
 
 <div class="controls">
@@ -51,7 +52,7 @@
 
 <div id="emptyState" class="empty" hidden>
   <div class="empty-emoji">🎾</div>
-  <div class="empty-text">No matches</div>
+  <div class="empty-text" id="emptyText">No matches</div>
 </div>
 
 <footer class="footer">

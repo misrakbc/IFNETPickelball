@@ -4,674 +4,524 @@
     "name": "Aditya Agarwal",
     "ticket": 50,
     "level": "Intermediate",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)",
-    "email": "sanjeevjais@yahoo.com",
-    "buyer": "Sanjeev Jaiswal"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 2,
     "name": "Divya Agarwalla",
     "ticket": 37,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "divya.agarwalla@gmail.com",
-    "buyer": "Divya Agarwalla"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 4,
     "name": "Nina Aragam",
     "ticket": 64,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "nina.aragam@gmail.com",
-    "buyer": "Amee Pant"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 5,
     "name": "Pavithra Ashok",
     "ticket": 59,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "a.pavithra1@gmail.com",
-    "buyer": "Deepak Mohan"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 6,
     "name": "Vicky Bhargava",
     "ticket": 15,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "vjbhargava@gmail.com",
-    "buyer": "Vasu Chandrasekaran"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 7,
     "name": "Kriti Bhatia",
     "ticket": 20,
     "level": "First-time",
-    "levelRaw": "First time playing",
-    "email": "kbhatia64@gmail.com",
-    "buyer": "Jay Pathmanathan"
+    "levelRaw": "First time playing"
   },
   {
     "id": 8,
     "name": "Isha Chanana",
     "ticket": 60,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "isha.chanana@gmail.com",
-    "buyer": "Vinayak Manchanda"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 9,
     "name": "Vasu Chandrasekaran",
     "ticket": 14,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "vasu81@gmail.com",
-    "buyer": "Vasu Chandrasekaran"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 10,
     "name": "Mitul Desai",
     "ticket": 49,
     "level": "Intermediate",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)",
-    "email": "sanjeevjais@yahoo.com",
-    "buyer": "Sanjeev Jaiswal"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 11,
     "name": "Deepak Dibya",
     "ticket": 2,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "dibyadeepak@gmail.com",
-    "buyer": "DEEPAK DIBYA"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 13,
     "name": "Harit Doshi",
     "ticket": 44,
     "level": "Advanced+",
-    "levelRaw": "Advanced+ (DUPR 4.0+)",
-    "email": "parulbordia@hotmail.com",
-    "buyer": "Parul Doshi"
+    "levelRaw": "Advanced+ (DUPR 4.0+)"
   },
   {
     "id": 12,
     "name": "Parul Doshi",
     "ticket": 43,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "parulbordia@hotmail.com",
-    "buyer": "Parul Doshi"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 14,
     "name": "Raj Dudani",
     "ticket": 62,
     "level": "First-time",
-    "levelRaw": "First time playing",
-    "email": "raj_dudani@yahoo.com",
-    "buyer": "Raj Dudani"
+    "levelRaw": "First time playing"
   },
   {
     "id": 15,
     "name": "Manisha Eckton",
     "ticket": 39,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "ecktonmanisha@gmail.com",
-    "buyer": "Manisha Eckton"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 16,
     "name": "Michael Eckton",
     "ticket": 40,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "meck152@gmail.com",
-    "buyer": "Manisha Eckton"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 17,
     "name": "Devesh Gandhi",
     "ticket": 1,
     "level": "Advanced+",
-    "levelRaw": "Advanced+ (DUPR 4.0+)",
-    "email": "devesh_gandhi@yahoo.com",
-    "buyer": "Devesh Gandhi"
+    "levelRaw": "Advanced+ (DUPR 4.0+)"
   },
   {
     "id": 18,
     "name": "Himanshu Gandhi",
     "ticket": 29,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "h.v.gandhi@gmail.com",
-    "buyer": "Himanshu Gandhi"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 19,
     "name": "Geeti Gangal",
     "ticket": 52,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "geeti.gangal@gmail.com",
-    "buyer": "Geeti Gangal"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 20,
     "name": "Puneet Gangal",
     "ticket": 53,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "pgangal@gmail.com",
-    "buyer": "Geeti Gangal"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 21,
     "name": "Reshma Goenka",
     "ticket": 47,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "reshmagoenka@gmail.com",
-    "buyer": "Rohitashwa Goenka"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 22,
     "name": "Meera Grover",
     "ticket": 9,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "mgrover@partners.org",
-    "buyer": "Meera Grover"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 23,
     "name": "Paulomi Gudka",
     "ticket": 32,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "paulomi99@gmail.com",
-    "buyer": "Rajesh Shah"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 24,
     "name": "Ryan Hayden",
     "ticket": 65,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "ryhayden@gmail.com",
-    "buyer": "Ryan Hayden"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 25,
     "name": "Allen Hwang",
     "ticket": 8,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "allen.hwang@gmail.com",
-    "buyer": "Supriya Rao"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 26,
     "name": "Sanjeev Jaiswal",
     "ticket": 48,
     "level": "Intermediate",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)",
-    "email": "sanjeevjais@yahoo.com",
-    "buyer": "Sanjeev Jaiswal"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 27,
     "name": "Rajneesh Jalan",
     "ticket": 41,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "rjalan2@gmail.com",
-    "buyer": "Raj Jalan"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 28,
     "name": "Rashmi Jalan",
     "ticket": 42,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "rdhundia@gmail.com",
-    "buyer": "Raj Jalan"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 29,
     "name": "Chintan Jhaveri",
     "ticket": 16,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "chintan22@gmail.com",
-    "buyer": "Vasu Chandrasekaran"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 30,
     "name": "Devika Kapoor",
     "ticket": 36,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "devikakapoor@hotmail.com",
-    "buyer": "Devika Kapoor"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 31,
     "name": "Reshma Katwa",
     "ticket": 56,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "reshmakatwa24@gmail.com",
-    "buyer": "Reshma Katwa"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 32,
     "name": "Umakanth Katwa",
     "ticket": 57,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "reshmakatwa24@gmail.com",
-    "buyer": "Reshma Katwa"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 33,
     "name": "Teena Kohli",
     "ticket": 33,
     "level": "First-time",
-    "levelRaw": "First time playing",
-    "email": "teena.kohli@gmail.com",
-    "buyer": "Teena Kohli"
+    "levelRaw": "First time playing"
   },
   {
     "id": 34,
     "name": "Amar Lalaji",
     "ticket": 17,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "alalaji@gmail.com",
-    "buyer": "Vasu Chandrasekaran"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 35,
     "name": "Anita Lavakumar",
     "ticket": 21,
     "level": "First-time",
-    "levelRaw": "First time playing",
-    "email": "alavakumar@yahoo.com",
-    "buyer": "Anita Lavakumar"
+    "levelRaw": "First time playing"
   },
   {
     "id": 36,
     "name": "Karthik Lavakumar",
     "ticket": 22,
     "level": "First-time",
-    "levelRaw": "First time playing",
-    "email": "kar_lava@yahoo.com",
-    "buyer": "Anita Lavakumar"
+    "levelRaw": "First time playing"
   },
   {
     "id": 37,
     "name": "Charu Madan",
     "ticket": 35,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "tony@bostoninvestments.com",
-    "buyer": "Tony Madan"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 38,
     "name": "Rekha Madan",
     "ticket": 66,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "rekhamadan@gmail.com",
-    "buyer": "Ryan Hayden"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 39,
     "name": "TONY MADAN",
     "ticket": 34,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "tony@bostoninvestments.com",
-    "buyer": "Tony Madan"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 41,
     "name": "Deepak Malhotra",
     "ticket": 54,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "dmalhotra@hbs.edu",
-    "buyer": "Deepak Malhotra"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 40,
     "name": "Shikha Malhotra",
     "ticket": 3,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "shikha.m.malhotra@gmail.com",
-    "buyer": "Shikha Malhotra"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 42,
     "name": "Vinayak Manchanda",
     "ticket": 61,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "vinman1@gmail.com",
-    "buyer": "Vinayak Manchanda"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 43,
     "name": "Sonal Mankodi",
     "ticket": 4,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "sonalmankodi@gmail.com",
-    "buyer": "Sonal Mankodi"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 44,
     "name": "Malav Mehta",
     "ticket": 69,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "malav_mehta@hotmail.com",
-    "buyer": "palak mehta"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 45,
     "name": "Palak Mehta",
     "ticket": 70,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "palakmehta@gmail.com",
-    "buyer": "palak mehta"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 46,
     "name": "Kanishka Misra",
     "ticket": 11,
     "level": "Advanced+",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0), Advanced+ (DUPR 4.0+)",
-    "email": "kanishka.misra@gmail.com",
-    "buyer": "Meenakshi Nagarajan"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0), Advanced+ (DUPR 4.0+)"
   },
   {
     "id": 47,
     "name": "Nikita Mody-Patel",
     "ticket": 27,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "nikitamodypatel@gmail.com",
-    "buyer": "Nikita Mody-Patel Nikita Mody-Patel"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 48,
     "name": "Deepak Mohan",
     "ticket": 58,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "deepakmohan.mdi@gmail.com",
-    "buyer": "Deepak Mohan"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 49,
     "name": "Ashish Mrig",
     "ticket": 51,
     "level": "Intermediate",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)",
-    "email": "sanjeevjais@yahoo.com",
-    "buyer": "Sanjeev Jaiswal"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 50,
     "name": "Ushma Multani",
     "ticket": 74,
     "level": "First-time",
-    "levelRaw": "First time playing",
-    "email": "umultani@gmail.com",
-    "buyer": "Ushma Multani"
+    "levelRaw": "First time playing"
   },
   {
     "id": 3,
     "name": "Brendan O'Donohoe",
     "ticket": 38,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "divya.agarwalla@gmail.com",
-    "buyer": "Divya Agarwalla"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 51,
     "name": "Ravi Panchmatia",
     "ticket": 18,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "ravi.panchmatia@gmail.com",
-    "buyer": "Vasu Chandrasekaran"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 52,
     "name": "Amee Patel Pant",
     "ticket": 63,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "ameepie@aol.com",
-    "buyer": "Amee Pant"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 53,
     "name": "Krishna Parekh",
     "ticket": 5,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "krishna.parekh@gmail.com",
-    "buyer": "krishna parekh"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 55,
     "name": "Parag Patel",
     "ticket": 73,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "parag.j.patel@gmail.com",
-    "buyer": "Neha Patel"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 54,
     "name": "Pulin Patel",
     "ticket": 28,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "pulin11@gmail.com",
-    "buyer": "Nikita Mody-Patel Nikita Mody-Patel"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 56,
     "name": "Jay Pathmanathan",
     "ticket": 45,
     "level": "First-time",
-    "levelRaw": "First time playing",
-    "email": "kbhatia64@gmail.com",
-    "buyer": "Jay Pathmanathan"
+    "levelRaw": "First time playing"
   },
   {
     "id": 57,
     "name": "Rinaa Punglia",
     "ticket": 55,
     "level": "Intermediate",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)",
-    "email": "rpunglia@icloud.com",
-    "buyer": "Rinaa Punglia"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 59,
     "name": "Shibani Rao",
     "ticket": 19,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "shibani.sain@gmail.com",
-    "buyer": "Shibani Sain Rao"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 58,
     "name": "Supriya Rao",
     "ticket": 7,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "suprao@gmail.com",
-    "buyer": "Supriya Rao"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 60,
     "name": "Rahul Rathod",
     "ticket": 46,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "rahul@rathod.us",
-    "buyer": "Rahul Rathod"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 61,
     "name": "Sumeet Sabharwal",
     "ticket": 12,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "sabhas@yahoo.com",
-    "buyer": "Sumeet Sabharwal"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 62,
     "name": "Vishakha Sabharwal",
     "ticket": 13,
     "level": "First-time",
-    "levelRaw": "First time playing",
-    "email": "vishakhac24@gmail.com",
-    "buyer": "Sumeet Sabharwal"
+    "levelRaw": "First time playing"
   },
   {
     "id": 63,
     "name": "Preeti Sayana",
     "ticket": 77,
     "level": "First-time",
-    "levelRaw": "First time playing",
-    "email": "psayana@yahoo.com",
-    "buyer": "Raj Dudani"
+    "levelRaw": "First time playing"
   },
   {
     "id": 67,
     "name": "Ashish Shah",
     "ticket": 30,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "ashishfuture@gmail.com",
-    "buyer": "Himanshu Gandhi"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 70,
     "name": "Puja Shah",
     "ticket": 71,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "pujakochar@gmail.com",
-    "buyer": "palak mehta"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 68,
     "name": "Rajesh Shah",
     "ticket": 31,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "rajesh7403@gmail.com",
-    "buyer": "Rajesh Shah"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 64,
     "name": "Roopshree Shah",
     "ticket": 23,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "roopshreeshah@gmail.com",
-    "buyer": "Roopshree Shah"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 65,
     "name": "Sabiha Shah",
     "ticket": 25,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "sabihashah81@gmail.com",
-    "buyer": "Sabiha Shah"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 66,
     "name": "Sachin Shah",
     "ticket": 26,
     "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)",
-    "email": "sachin8@gmail.com",
-    "buyer": "Sabiha Shah"
+    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 69,
     "name": "Shimul Shah",
     "ticket": 67,
     "level": "Intermediate",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)",
-    "email": "shimul.a.shah@gmail.com",
-    "buyer": "Shimul Shah"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)"
   },
   {
     "id": 71,
     "name": "Niraj Shanbhag",
     "ticket": 6,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "nshanbhag@gmail.com",
-    "buyer": "krishna parekh"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 72,
     "name": "Sunil Shroff",
     "ticket": 10,
     "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)",
-    "email": "linus_shroff@yahoo.com",
-    "buyer": "Meera Grover"
+    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
   },
   {
     "id": 73,
     "name": "Susheel Sukhtankar",
     "ticket": 75,
     "level": "First-time",
-    "levelRaw": "First time playing",
-    "email": "susheel.sukhtankar@gmail.com",
-    "buyer": "Ushma Multani"
+    "levelRaw": "First time playing"
   },
   {
     "id": 74,
     "name": "Neel Tiku",
     "ticket": 24,
     "level": "Advanced+",
-    "levelRaw": "Advanced+ (DUPR 4.0+)",
-    "email": "neeltiku1@gmail.com",
-    "buyer": "Roopshree Shah"
+    "levelRaw": "Advanced+ (DUPR 4.0+)"
   },
   {
     "id": 75,
     "name": "Sneha Veeragoudar",
     "ticket": 72,
     "level": "First-time",
-    "levelRaw": "First time playing",
-    "email": "svmail@protonmail.com",
-    "buyer": "Sneha Veeragoudar"
+    "levelRaw": "First time playing"
   }
 ]

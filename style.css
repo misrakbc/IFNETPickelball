@@ -261,9 +261,9 @@ body {
 .level-adv   { background: var(--level-adv); }
 .level-other { background: #777; }
 
-.email {
-  color: var(--muted);
-  word-break: break-all;
+.check-time {
+  color: var(--green-dark);
+  font-weight: 500;
 }
 
 /* ---------- Buttons ---------- */
@@ -283,6 +283,24 @@ body {
 .btn-checkin:active {
   transform: scale(.98);
   background: var(--green-dark);
+}
+
+.btn-uncheck {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--danger);
+  background: white;
+  border: 1px solid var(--danger);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform .05s, background .15s;
+}
+
+.btn-uncheck:active {
+  transform: scale(.98);
+  background: #fdecea;
 }
 
 .checked-info {

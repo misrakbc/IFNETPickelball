@@ -6,7 +6,7 @@ const LOCAL_KEY = 'ifnet-pickleball-checkins-v1';
 const state = {
   attendees: [],
   checkins: {},        // { [attendeeId]: timestampMs }
-  tab: 'checkin',      // 'checkin' | 'all'
+  tab: 'checkin',      // 'checkin' | 'checked' | 'all'
   level: 'all',
   query: '',
   mode: 'local',       // 'local' | 'firebase'
@@ -159,13 +159,15 @@ function render() {
     if (state.level !== 'all' && a.level !== state.level) return false;
     if (state.query && !a.name.toLowerCase().includes(state.query)) return false;
     if (state.tab === 'checkin' && state.checkins[a.id]) return false;
+    if (state.tab === 'checked' && !state.checkins[a.id]) return false;
     return true;
   });
 
-  if (state.tab === 'checkin') {
-    // Already filtered out checked-in. Sort by name (already sorted in JSON).
-  } else {
-    // All tab: show not-checked-in first, then checked-in
+  if (state.tab === 'checked') {
+    // Most recently checked in first
+    items.sort((a, b) => (state.checkins[b.id] || 0) - (state.checkins[a.id] || 0));
+  } else if (state.tab === 'all') {
+    // Show not-checked-in first, then checked-in
     items.sort((a, b) => {
       const ac = !!state.checkins[a.id], bc = !!state.checkins[b.id];
       if (ac !== bc) return ac - bc;
@@ -176,12 +178,16 @@ function render() {
   if (items.length === 0) {
     list.innerHTML = '';
     empty.hidden = false;
+    document.getElementById('emptyText').textContent =
+      state.tab === 'checked' ? 'Nobody checked in yet' : 'No matches';
     return;
   }
   empty.hidden = true;
 
-  const html = items.map(a => state.tab === 'checkin' ? renderCheckinCard(a) : renderAllCard(a)).join('');
-  list.innerHTML = html;
+  const renderer = state.tab === 'checkin' ? renderCheckinCard
+                 : state.tab === 'checked' ? renderCheckedCard
+                 : renderAllCard;
+  list.innerHTML = items.map(renderer).join('');
 
   // Attach handlers
   list.querySelectorAll('[data-checkin]').forEach(btn => {
@@ -201,9 +207,28 @@ function renderCheckinCard(a) {
       </div>
       <div class="meta">
         <span class="level-pill level-${cssClass(a.level)}">${escapeHtml(a.level)}</span>
-        ${a.email ? `<span class="email">${escapeHtml(a.email)}</span>` : ''}
       </div>
       <button class="btn-checkin" data-checkin="${a.id}">Check In</button>
+    </div>
+  `;
+}
+
+function renderCheckedCard(a) {
+  const ts = state.checkins[a.id];
+  return `
+    <div class="card checked">
+      <div class="card-row">
+        <div class="name">
+          <span class="checkmark">✓</span>
+          ${escapeHtml(a.name)}
+        </div>
+        ${a.ticket != null ? `<span class="ticket">#${a.ticket}</span>` : ''}
+      </div>
+      <div class="meta">
+        <span class="level-pill level-${cssClass(a.level)}">${escapeHtml(a.level)}</span>
+        <span class="check-time">Checked in ${formatTime(ts)}</span>
+      </div>
+      <button class="btn-uncheck" data-undo="${a.id}">Undo Check-In</button>
     </div>
   `;
 }
@@ -222,7 +247,6 @@ function renderAllCard(a) {
       </div>
       <div class="meta">
         <span class="level-pill level-${cssClass(a.level)}">${escapeHtml(a.level)}</span>
-        ${a.email ? `<span class="email">${escapeHtml(a.email)}</span>` : ''}
       </div>
       ${isIn ? `
         <div class="checked-info">
