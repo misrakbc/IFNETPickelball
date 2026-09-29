@@ -2,526 +2,435 @@
   {
     "id": 1,
     "name": "Aditya Agarwal",
-    "ticket": 50,
-    "level": "Intermediate",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)"
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
   },
   {
     "id": 2,
     "name": "Divya Agarwalla",
-    "ticket": 37,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 4,
-    "name": "Nina Aragam",
-    "ticket": 64,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 5,
-    "name": "Pavithra Ashok",
-    "ticket": 59,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 6,
-    "name": "Vicky Bhargava",
-    "ticket": 15,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 7,
-    "name": "Kriti Bhatia",
-    "ticket": 20,
-    "level": "First-time",
-    "levelRaw": "First time playing"
-  },
-  {
-    "id": 8,
-    "name": "Isha Chanana",
-    "ticket": 60,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 9,
-    "name": "Vasu Chandrasekaran",
-    "ticket": 14,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 10,
-    "name": "Mitul Desai",
-    "ticket": 49,
-    "level": "Intermediate",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 11,
-    "name": "Deepak Dibya",
-    "ticket": 2,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 13,
-    "name": "Harit Doshi",
-    "ticket": 44,
-    "level": "Advanced+",
-    "levelRaw": "Advanced+ (DUPR 4.0+)"
-  },
-  {
-    "id": 12,
-    "name": "Parul Doshi",
-    "ticket": 43,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 14,
-    "name": "Raj Dudani",
-    "ticket": 62,
-    "level": "First-time",
-    "levelRaw": "First time playing"
-  },
-  {
-    "id": 15,
-    "name": "Manisha Eckton",
-    "ticket": 39,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 16,
-    "name": "Michael Eckton",
-    "ticket": 40,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 17,
-    "name": "Devesh Gandhi",
-    "ticket": 1,
-    "level": "Advanced+",
-    "levelRaw": "Advanced+ (DUPR 4.0+)"
-  },
-  {
-    "id": 18,
-    "name": "Himanshu Gandhi",
-    "ticket": 29,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 19,
-    "name": "Geeti Gangal",
-    "ticket": 52,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 20,
-    "name": "Puneet Gangal",
-    "ticket": 53,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 21,
-    "name": "Reshma Goenka",
-    "ticket": 47,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 22,
-    "name": "Meera Grover",
-    "ticket": 9,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 23,
-    "name": "Paulomi Gudka",
-    "ticket": 32,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 24,
-    "name": "Ryan Hayden",
-    "ticket": 65,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 25,
-    "name": "Allen Hwang",
-    "ticket": 8,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 26,
-    "name": "Sanjeev Jaiswal",
-    "ticket": 48,
-    "level": "Intermediate",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 27,
-    "name": "Rajneesh Jalan",
-    "ticket": 41,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 28,
-    "name": "Rashmi Jalan",
-    "ticket": 42,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 29,
-    "name": "Chintan Jhaveri",
-    "ticket": 16,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 30,
-    "name": "Devika Kapoor",
-    "ticket": 36,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 31,
-    "name": "Reshma Katwa",
-    "ticket": 56,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 32,
-    "name": "Umakanth Katwa",
-    "ticket": 57,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 33,
-    "name": "Teena Kohli",
-    "ticket": 33,
-    "level": "First-time",
-    "levelRaw": "First time playing"
-  },
-  {
-    "id": 34,
-    "name": "Amar Lalaji",
-    "ticket": 17,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 35,
-    "name": "Anita Lavakumar",
-    "ticket": 21,
-    "level": "First-time",
-    "levelRaw": "First time playing"
-  },
-  {
-    "id": 36,
-    "name": "Karthik Lavakumar",
-    "ticket": 22,
-    "level": "First-time",
-    "levelRaw": "First time playing"
-  },
-  {
-    "id": 37,
-    "name": "Charu Madan",
-    "ticket": 35,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 38,
-    "name": "Rekha Madan",
-    "ticket": 66,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 39,
-    "name": "TONY MADAN",
-    "ticket": 34,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 41,
-    "name": "Deepak Malhotra",
-    "ticket": 54,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 40,
-    "name": "Shikha Malhotra",
-    "ticket": 3,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 42,
-    "name": "Vinayak Manchanda",
-    "ticket": 61,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 43,
-    "name": "Sonal Mankodi",
-    "ticket": 4,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 44,
-    "name": "Malav Mehta",
-    "ticket": 69,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 45,
-    "name": "Palak Mehta",
-    "ticket": 70,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 46,
-    "name": "Kanishka Misra",
-    "ticket": 11,
-    "level": "Advanced+",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0), Advanced+ (DUPR 4.0+)"
-  },
-  {
-    "id": 47,
-    "name": "Nikita Mody-Patel",
-    "ticket": 27,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 48,
-    "name": "Deepak Mohan",
-    "ticket": 58,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 49,
-    "name": "Ashish Mrig",
-    "ticket": 51,
-    "level": "Intermediate",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 50,
-    "name": "Ushma Multani",
-    "ticket": 74,
-    "level": "First-time",
-    "levelRaw": "First time playing"
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
   },
   {
     "id": 3,
+    "name": "Vijayendra Bhargava",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 4,
+    "name": "Kumkum Bhasin",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 5,
+    "name": "Kriti Bhatia",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 6,
+    "name": "Isha Chanana",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 7,
+    "name": "Vasu Chandrasekaran",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 8,
+    "name": "Mitul Desai",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 9,
+    "name": "Deep Deshpande",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 10,
+    "name": "Vir Dholabhai",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 11,
+    "name": "Alpa Dhruv",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 12,
+    "name": "Manisha Eckton",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 13,
+    "name": "Michael Eckton",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 14,
+    "name": "Sanjli Gidwaney",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 15,
+    "name": "Vinay Gidwaney",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 16,
+    "name": "Monika Godara",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 17,
+    "name": "Rohit Goenka",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 18,
+    "name": "Paulomi Gudka",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 19,
+    "name": "Allen Hwang",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 20,
+    "name": "Sanjeev Jaiswal",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 21,
+    "name": "Chintan Jhaveri",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 22,
+    "name": "Devika Kapoor",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 23,
+    "name": "Parthey Khanderia",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 24,
+    "name": "Teena Kohli",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 25,
+    "name": "Sonia Kumar",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 26,
+    "name": "Amar Lalaji",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 27,
+    "name": "Shikha Malhotra",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 28,
+    "name": "Vineet Malik",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 29,
+    "name": "Vinayak Manchanda",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 30,
+    "name": "Hiren Mankodi",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 31,
+    "name": "Sonal Mankodi",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 32,
+    "name": "Malav Mehta",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 33,
+    "name": "Palak Mehta",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 34,
+    "name": "Ashish Mrig",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 35,
+    "name": "Neal Muni",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 36,
+    "name": "Raghu Muppavarapu",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 37,
+    "name": "Mouli Narayanan",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 38,
     "name": "Brendan O'Donohoe",
-    "ticket": 38,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 39,
+    "name": "Ravi Panchmatia",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 40,
+    "name": "Kaavya Paruchuri",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 41,
+    "name": "Jay Patel",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 42,
+    "name": "Parag Patel",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 43,
+    "name": "Pulin Patel",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 44,
+    "name": "Bharti Rai",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 45,
+    "name": "Amit Rao",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 46,
+    "name": "Shibani Rao",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 47,
+    "name": "Supriya Rao",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 48,
+    "name": "Rahul Rathod",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 49,
+    "name": "Anubha Sacheti",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 50,
+    "name": "Gautam Shah",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
   },
   {
     "id": 51,
-    "name": "Ravi Panchmatia",
-    "ticket": 18,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
+    "name": "Mihir Shah",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
   },
   {
     "id": 52,
-    "name": "Amee Patel Pant",
-    "ticket": 63,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
+    "name": "Neil Shah",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
   },
   {
     "id": 53,
-    "name": "Krishna Parekh",
-    "ticket": 5,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 55,
-    "name": "Parag Patel",
-    "ticket": 73,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
+    "name": "Puja Shah",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
   },
   {
     "id": 54,
-    "name": "Pulin Patel",
-    "ticket": 28,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
+    "name": "Rajesh Shah",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 55,
+    "name": "Shimul Shah",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
   },
   {
     "id": 56,
-    "name": "Jay Pathmanathan",
-    "ticket": 45,
-    "level": "First-time",
-    "levelRaw": "First time playing"
+    "name": "Keshav Shivdasani",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
   },
   {
     "id": 57,
-    "name": "Rinaa Punglia",
-    "ticket": 55,
-    "level": "Intermediate",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 59,
-    "name": "Shibani Rao",
-    "ticket": 19,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
+    "name": "Varun Uppal",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
   },
   {
     "id": 58,
-    "name": "Supriya Rao",
-    "ticket": 7,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
+    "name": "Anupam Verma",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
+  },
+  {
+    "id": 59,
+    "name": "Janhavi Wadhwani",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
   },
   {
     "id": 60,
-    "name": "Rahul Rathod",
-    "ticket": 46,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
+    "name": "Neal Wadhwani",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
   },
   {
     "id": 61,
-    "name": "Sumeet Sabharwal",
-    "ticket": 12,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
+    "name": "Anu Yajnik",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
   },
   {
     "id": 62,
-    "name": "Vishakha Sabharwal",
-    "ticket": 13,
-    "level": "First-time",
-    "levelRaw": "First time playing"
-  },
-  {
-    "id": 63,
-    "name": "Preeti Sayana",
-    "ticket": 77,
-    "level": "First-time",
-    "levelRaw": "First time playing"
-  },
-  {
-    "id": 67,
-    "name": "Ashish Shah",
-    "ticket": 30,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 70,
-    "name": "Puja Shah",
-    "ticket": 71,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 68,
-    "name": "Rajesh Shah",
-    "ticket": 31,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 64,
-    "name": "Roopshree Shah",
-    "ticket": 23,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 65,
-    "name": "Sabiha Shah",
-    "ticket": 25,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 66,
-    "name": "Sachin Shah",
-    "ticket": 26,
-    "level": "Intermediate",
-    "levelRaw": "Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 69,
-    "name": "Shimul Shah",
-    "ticket": 67,
-    "level": "Intermediate",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0), Intermediate (DUPR 3.0-4.0)"
-  },
-  {
-    "id": 71,
-    "name": "Niraj Shanbhag",
-    "ticket": 6,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 72,
-    "name": "Sunil Shroff",
-    "ticket": 10,
-    "level": "Beginner",
-    "levelRaw": "Beginner/Adv. Beginner (DUPR 2.0-3.0)"
-  },
-  {
-    "id": 73,
-    "name": "Susheel Sukhtankar",
-    "ticket": 75,
-    "level": "First-time",
-    "levelRaw": "First time playing"
-  },
-  {
-    "id": 74,
-    "name": "Neel Tiku",
-    "ticket": 24,
-    "level": "Advanced+",
-    "levelRaw": "Advanced+ (DUPR 4.0+)"
-  },
-  {
-    "id": 75,
-    "name": "Sneha Veeragoudar",
-    "ticket": 72,
-    "level": "First-time",
-    "levelRaw": "First time playing"
+    "name": "Shriman Yajnik",
+    "ticket": null,
+    "level": "Other",
+    "levelRaw": ""
   }
 ]
